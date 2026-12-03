@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../../private/bootstrap.php';secureHeaders();header('Content-Type: application/javascript; charset=utf-8');header('Cache-Control: no-cache');echo 'const SPECIFICATIONS = '.json_encode(state()['specs'],JSON_UNESCAPED_UNICODE|JSON_HEX_TAG|JSON_INVALID_UTF8_SUBSTITUTE).';';

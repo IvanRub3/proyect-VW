@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "VAG Heritage Ultimate",
+  "short_name": "VAG Ultimate",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090c12",
+  "theme_color": "#090c12",
+  "description": "Archivo automovilístico, catálogo, garaje y laboratorio de movilidad.",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Catálogo",
+      "url": "./#catalogo"
+    },
+    {
+      "name": "Mi garaje",
+      "url": "./#garaje"
+    },
+    {
+      "name": "Motor Quiz",
+      "url": "./#herramientas"
+    },
+    {
+      "name": "Arcade",
+      "url": "./#arcade"
+    }
+  ]
+}

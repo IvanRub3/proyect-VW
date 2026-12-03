@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:80"
+    environment:
+      VAG_STORE: /var/lib/vag
+      VAG_HTTPS: "${VAG_HTTPS:-0}"
+    volumes:
+      - vag_data:/var/lib/vag
+    restart: unless-stopped
+volumes:
+  vag_data:

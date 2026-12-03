@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../private/bootstrap.php';secureHeaders();if($_SERVER['REQUEST_METHOD']!=='POST'||($_SERVER['HTTP_SEC_FETCH_SITE']??'same-origin')==='cross-site')jsonOut(['ok'=>false],405);$event=$_POST['event']??'';if(!in_array($event,['quiz','recommendation','detail','arcade'],true))jsonOut(['ok'=>false],400);metric($event);jsonOut(['ok'=>true]);
